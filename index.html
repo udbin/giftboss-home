@@ -36,6 +36,7 @@ summary::-webkit-details-marker{display:none}
 .dm-off{animation-name:dmOff;animation-duration:14s;animation-iteration-count:infinite;animation-timing-function:linear;animation-fill-mode:both}.dm-on{opacity:0;animation-name:dmOn;animation-duration:14s;animation-iteration-count:infinite;animation-timing-function:linear;animation-fill-mode:both}
 .dm-pop{animation-name:dmPop;animation-duration:14s;animation-iteration-count:infinite;animation-timing-function:linear;animation-fill-mode:both}
 @media (prefers-reduced-motion: reduce){.dm-phone *{animation:none !important}}
+@media (max-width: 360px){.dm-phone{zoom:.88}}
 @keyframes dmS2{0%{transform:translateX(calc(100% + 40px))}20.714%{transform:translateX(calc(100% + 40px));animation-timing-function:cubic-bezier(.22,.8,.24,1)}23.571%{transform:translateX(0)}45.714%{transform:translateX(0);animation-timing-function:step-end}46.071%{transform:translateX(calc(100% + 40px))}100%{transform:translateX(calc(100% + 40px))}}
 @keyframes dmS3{0%{transform:translateX(calc(100% + 40px))}42.143%{transform:translateX(calc(100% + 40px));animation-timing-function:cubic-bezier(.22,.8,.24,1)}45%{transform:translateX(0)}71.071%{transform:translateX(0);animation-timing-function:step-end}71.429%{transform:translateX(calc(100% + 40px))}100%{transform:translateX(calc(100% + 40px))}}
 @keyframes dmS4{0%{transform:translateX(calc(100% + 40px))}68.571%{transform:translateX(calc(100% + 40px));animation-timing-function:cubic-bezier(.22,.8,.24,1)}71.429%{transform:translateX(0)}94.286%{transform:translateX(0);animation-timing-function:cubic-bezier(.5,0,.75,.4)}97.500%{transform:translateX(calc(100% + 40px))}100%{transform:translateX(calc(100% + 40px))}}
@@ -74,7 +75,7 @@ summary::-webkit-details-marker{display:none}
 
 <section id="top" style="padding: 72px 24px 88px">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 56px">
-<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
 <span style="align-self: flex-start; padding: 6px 14px; border-radius: 999px; background: #EEF3FF; color: #1F4FD8; font-size: 14px; font-weight: 700">B2B 임직원 선택형 선물</span>
 <h1 style="margin: 0; font-size: clamp(34px, 8.6vw, 52px); line-height: 1.25; font-weight: 900; letter-spacing: -0.03em">임직원 선물,<br>고르는 건 직원에게<br>맡기세요</h1>
 <p style="margin: 0; font-size: 19px; color: #4A5361; max-width: 520px">카카오톡 링크 하나로 직원이 직접 상품과 사이즈를 고릅니다. 담당자는 정리된 발주서만 받으면 됩니다.</p>
@@ -84,7 +85,7 @@ summary::-webkit-details-marker{display:none}
 </div>
 <p style="margin: 0; font-size: 14px; color: #5B6472">앱 설치·회원가입 없음 · 고객사별 전용 페이지 · 발주서 자동 정리</p>
 </div>
-<div style="flex: 0 1 320px; display: flex; flex-direction: column; align-items: center; gap: 14px">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; align-items: center; gap: 14px">
 <div class="dm-phone" role="img" aria-label="직원 화면 데모: 인삿말을 보고, 상품을 고르고, 사이즈를 선택하면 선택이 완료됩니다" style="width: 300px; height: 600px; box-sizing: border-box; border: 8px solid #15181E; border-radius: 40px; overflow: hidden; position: relative; background: #FFFFFF">
 <div aria-hidden="true">
 <div class="dm-s dm-s1" style="z-index: 1; background: #1F4FD8">
